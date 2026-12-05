@@ -15,7 +15,7 @@ The relational schema consists of four core tables (100 records each, 400 record
 ## Methodology & Workflow
 1. **Reproducible Data Generation:** Programmatic reconstruction of all four relational tables (`exhibitions`, `artifacts`, `staff`, `visitors`) matching exact categorical frequencies and numeric bounds.
 2. **Custom EDA Functions:** Reusable R functions (`generate_frequency_and_percentage()` and `summarize_numeric_variables()`) to automate frequency/percentage breakdowns and descriptive statistics (Mean, Median, SD, Min, Max, Q1, Q3).
-3. **Exploratory Visualizations:** Custom-styled `ggplot2` bar charts and boxplots inspecting artifact categories, staff specializations, favorite exhibition frequencies, and daily visitor distributions across exhibition themes.
+3. **Exploratory Visualizations:** High-contrast `ggplot2` bar charts and boxplots styled with an alternating categorical color palette (`#0FB5AE`, `#F68511`, `#4046CA`, `#DE3D82`, `#72E06A`, `#7B42BC`, `#F5C710`) inspecting artifact categories, staff specializations, favorite exhibition frequencies, and daily visitor distributions across exhibition themes.
 4. **Statistical Hypothesis Testing:**
    * **Normality Assessment:** Shapiro-Wilk tests across favorite exhibition groups.
    * **Variance Homogeneity:** Levene's test (`car::leveneTest`) across groups.
