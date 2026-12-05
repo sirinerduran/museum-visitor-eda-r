@@ -23,8 +23,8 @@ The relational schema consists of four core tables (100 records each, 400 record
 
 ## Key Analytical Findings
 * **Visitor Traffic Metrics:** Daily museum attendance averages **279.37 visitors** (Median: **295.50**, SD: **135.78**, Min: **56**, Max: **496**).
-* **Normality & Variance Checks:** Shapiro-Wilk tests across favorite exhibition groups indicated non-normal distributions for *Antik Mısır* ($p < 0.05$) and *Denizaltı Dünyası* ($p < 0.05$), while Levene's test confirmed homogeneity of variance across groups ($p > 0.05$).
-* **Exhibition Preference Impact (Kruskal-Wallis Test):** The non-parametric Kruskal-Wallis test ($p > 0.05$) found no statistically significant difference in daily visitor counts across favorite exhibition categories, indicating balanced visitor engagement across museum themes.
+* **Normality & Variance Checks:** Shapiro-Wilk tests across favorite exhibition groups indicated non-normal distributions for *Antik Mısır* (*p* < 0.05) and *Denizaltı Dünyası* (*p* < 0.05), while Levene's test confirmed homogeneity of variance across groups (*p* > 0.05).
+* **Exhibition Preference Impact (Kruskal-Wallis Test):** The non-parametric Kruskal-Wallis test (*p* > 0.05) found no statistically significant difference in daily visitor counts across favorite exhibition categories, indicating balanced visitor engagement across museum themes.
 * **Collection & Operations Insights:** *Bitki Örneği* (23%) and *Resim* (20%) represent the largest artifact categories, while relational SQL queries identified *Yerküre Keşfi* as the highest-traffic exhibition overall (**7,182** cumulative visitors).
 
 ## Repository Structure
